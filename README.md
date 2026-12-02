@@ -1,7 +1,10 @@
+# API de la Biblioteca
 
-## Endpoints principales
-- GET /
-- GET /libros
-- POST /libros
-- GET /libros/buscar
-- PUT, PATCH y DELETE /libros/{id}
+API REST desarrollada con **FastAPI** para gestionar libros con persistencia en `datos/libros.json`.
+
+## Instalación
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # En Windows: .venv\Scripts\activate
+pip install -r requirements.txt
